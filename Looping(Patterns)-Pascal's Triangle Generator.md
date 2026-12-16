@@ -44,6 +44,5 @@ Enter the number of rows: 5
 1 4 6 4 1
 ```
 ## Result
-```
+
 The program generated Pascal's Triangle for the number of rows entered by the user, computing each value with the formula C(n, k) = n! / (k!(n-k)!). For 5 rows, the triangle was printed in the correct shape, so the program was executed successfully.
-```
