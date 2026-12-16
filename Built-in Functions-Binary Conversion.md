@@ -21,6 +21,5 @@ Decimal number: 16
 Binary representation: 0b10000
 ```
 ## Result
-```
+
 The program converted the decimal number 16 into its binary form using Python's built-in bin() function.
-```
