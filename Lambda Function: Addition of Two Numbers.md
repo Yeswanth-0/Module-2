@@ -24,6 +24,4 @@ Enter the second number: 8
 Sum: 20
 ```
 ## Result
-```
 The program defined a lambda function f that takes two arguments and returns their sum. For the inputs 12 and 8, the output was 20, so the program was executed successfully.
-```
